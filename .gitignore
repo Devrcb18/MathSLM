@@ -1,0 +1,33 @@
+# Secrets — never commit real env files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# ML / training artifacts
+logs/
+*.log
+checkpoints/
+models/
+outputs/
+wandb/
+mlruns/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
