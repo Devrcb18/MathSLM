@@ -1,0 +1,10 @@
+torch>=2.0
+transformers>=4.36
+datasets
+trl>=0.12
+peft
+mlflow>=2.0
+dagshub
+python-dotenv
+bitsandbytes
+numpy
