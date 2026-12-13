@@ -8,3 +8,4 @@ dagshub
 python-dotenv
 bitsandbytes
 numpy
+streamlit
