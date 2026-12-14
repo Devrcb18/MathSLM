@@ -41,6 +41,38 @@ MathSLM/
 ├── .env.example
 └── .gitignore
 ```
+
+### Benchmark Comparison
+
+| Model | Exact Match Accuracy | Correct Predictions | Avg. Latency (s) | Peak GPU Memory (GB) |
+|---|---:|---:|---:|---:|
+| Base Model | 16.38% | 216 | 0.1296 | 2.16 |
+| LoRA (r=16) | **31.24%** | **412** | 0.2750 | 3.02 |
+| QLoRA (r=16) | 26.69% | 352 | 0.1963 | 3.02 |
+| LoRA (r=32) | 29.57% | 390 | 0.1797 | 3.05 |
+
+
+### Accuracy Gain per Second
+
+To compare accuracy improvement against inference latency, an additional experimental metric is introduced:
+
+$$
+\text{Accuracy Gain per Second} =
+\frac{\text{Accuracy}_{model}-\text{Accuracy}_{base}}
+{\text{Avg Latency}_{model}}
+$$
+
+The metric measures the increase in exact-match accuracy, in percentage points, relative to the model's average inference latency.
+
+| Configuration | Accuracy Gain | Accuracy Gain / Second |
+|---|---:|---:|
+| LoRA (r=16) | +14.86 pp | 54.03 |
+| QLoRA (r=16) | +10.31 pp | 52.53 |
+| LoRA (r=32) | +13.19 pp | **73.42** |
+
+*This is a custom comparative metric for this experiment, not a standardized LLM benchmark.*
+
+
 ## Demo
 
 ### Interactive Mathematical Reasoning
