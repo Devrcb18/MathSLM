@@ -66,9 +66,9 @@ The metric measures the increase in exact-match accuracy, in percentage points, 
 
 | Configuration | Accuracy Gain | Accuracy Gain / Second |
 |---|---:|---:|
-| LoRA (r=16) | +14.86 pp | 54.03 |
-| QLoRA (r=16) | +10.31 pp | 52.53 |
-| LoRA (r=32) | +13.19 pp | **73.42** |
+| LoRA (r=16) | 14.86  | 54.03 |
+| QLoRA (r=16) | 10.31  | 52.53 |
+| LoRA (r=32) | 13.19  | **73.42** |
 
 *This is a custom comparative metric for this experiment, not a standardized LLM benchmark.*
 
