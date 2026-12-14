@@ -9,7 +9,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 MODEL_DIR = "./models"
 BASE_LABEL = "Qwen2.5 Base Model ({})"
 
-st.set_page_config(page_title="Qwen2.5 Finetuned for GSM", page_icon="🧮", layout="centered")
+st.set_page_config(page_title="Qwen2.5 Finetuned for GSM", page_icon="*", layout="centered")
 
 st.markdown(
     """
