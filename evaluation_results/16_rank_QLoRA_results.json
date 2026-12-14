@@ -1,0 +1,11 @@
+{
+    "model": "16_rank_QLoRA",
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "GSM8K",
+    "accuracy": 26.686884003032603,
+    "correct": 352,
+    "total": 1319,
+    "average_inference_time": 0.1962816974222646,
+    "total_inference_time": 258.895558899967,
+    "peak_gpu_memory_gb": 3.016075611114502
+}

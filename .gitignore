@@ -1,9 +1,6 @@
-
 .env
 .env.*
 !.env.example
-
-# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -11,12 +8,13 @@ __pycache__/
 venv/
 env/
 ENV/
-
-# ML / training artifacts
 logs/
 *.log
-checkpoints/
+
 models/
+checkpoints/
+output/*
+!output/README.md
 outputs/
 wandb/
 mlruns/
@@ -25,8 +23,13 @@ mlruns/
 *.bin
 *.safetensors
 *.ckpt
-
-# OS / editor
+*.onnx
+!evaluation_results/
+!evaluation_results/*.json
+mlflow.db
+*.db
+*.sqlite
+*.sqlite3
 .DS_Store
 Thumbs.db
 .vscode/

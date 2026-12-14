@@ -1,0 +1,11 @@
+{
+    "model": "32_rank_LoRA",
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "GSM8K",
+    "accuracy": 29.567854435178166,
+    "correct": 390,
+    "total": 1319,
+    "average_inference_time": 0.17966774207736855,
+    "total_inference_time": 236.9817518000491,
+    "peak_gpu_memory_gb": 3.048851490020752
+}

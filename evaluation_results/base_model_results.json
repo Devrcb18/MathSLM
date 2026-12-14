@@ -1,0 +1,11 @@
+{
+    "model": "base_model",
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "GSM8K",
+    "accuracy": 16.376042456406367,
+    "correct": 216,
+    "total": 1319,
+    "average_inference_time": 0.12960831000753117,
+    "total_inference_time": 170.9533608999336,
+    "peak_gpu_memory_gb": 2.1625986099243164
+}
